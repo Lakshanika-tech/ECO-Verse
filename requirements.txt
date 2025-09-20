@@ -1,0 +1,8 @@
+streamlit
+python-dotenv
+ibm-watson
+ibm-watsonx-ai
+pydub
+ffmpeg-python
+requests
+gtts
